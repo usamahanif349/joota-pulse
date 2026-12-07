@@ -1,20 +1,20 @@
 {
-  "knn_cv_accuracy": 0.827,
-  "labelled_by_word_list": 16588,
-  "labelled_by_neighbours": 3960,
+  "knn_cv_accuracy": 0.823,
+  "labelled_by_word_list": 17280,
+  "labelled_by_neighbours": 4097,
   "k": 18,
   "silhouette_by_k": {
-    "8": 0.1234,
-    "10": 0.114,
-    "12": 0.127,
-    "14": 0.1305,
-    "16": 0.1323,
-    "18": 0.1385,
-    "20": 0.136
+    "8": 0.1297,
+    "10": 0.1185,
+    "12": 0.1323,
+    "14": 0.1373,
+    "16": 0.1338,
+    "18": 0.1392,
+    "20": 0.1385
   },
-  "nmi_embeddings_vs_needs": 0.383,
-  "nmi_tfidf_vs_needs": 0.266,
-  "comments": 32834,
-  "customer_comments": 28195,
-  "videos": 2942
+  "nmi_embeddings_vs_needs": 0.378,
+  "nmi_tfidf_vs_needs": 0.247,
+  "comments": 34886,
+  "customer_comments": 30130,
+  "videos": 3048
 }
