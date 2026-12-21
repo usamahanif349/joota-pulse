@@ -1,10 +1,10 @@
 {
-  "videos_found": 10101,
-  "videos_kept": 3257,
-  "comments_raw": 38592,
-  "comments_clean": 36259,
-  "new_comments": 8014,
-  "videos_fetched": 241,
-  "units_used": 6522,
-  "run_date": "2026-12-14"
+  "videos_found": 10471,
+  "videos_kept": 3361,
+  "comments_raw": 63567,
+  "comments_clean": 59549,
+  "new_comments": 31485,
+  "videos_fetched": 158,
+  "units_used": 6598,
+  "run_date": "2026-12-21"
 }

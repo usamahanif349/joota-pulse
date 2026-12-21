@@ -969,5 +969,99 @@
    "own_q": 5,
    "own_answered": 0
   }
+ },
+ {
+  "date": "2026-12-21",
+  "all": {
+   "comments": 54376,
+   "buying": 4918,
+   "waiting": 3417,
+   "own_q": 115,
+   "own_answered": 1
+  },
+  "core": {
+   "comments": 8845,
+   "buying": 1380,
+   "waiting": 808,
+   "own_q": 19,
+   "own_answered": 0
+  },
+  "Borjan": {
+   "comments": 3185,
+   "buying": 561,
+   "waiting": 344,
+   "own_q": 8,
+   "own_answered": 0
+  },
+  "Servis": {
+   "comments": 2755,
+   "buying": 390,
+   "waiting": 255,
+   "own_q": 11,
+   "own_answered": 0
+  },
+  "Ndure": {
+   "comments": 2905,
+   "buying": 429,
+   "waiting": 209,
+   "own_q": 0,
+   "own_answered": 0
+  },
+  "ECS Shoes": {
+   "comments": 2162,
+   "buying": 389,
+   "waiting": 266,
+   "own_q": 0,
+   "own_answered": 0
+  },
+  "Hush Puppies Pakistan": {
+   "comments": 3057,
+   "buying": 376,
+   "waiting": 274,
+   "own_q": 4,
+   "own_answered": 0
+  },
+  "Insignia": {
+   "comments": 2021,
+   "buying": 316,
+   "waiting": 197,
+   "own_q": 2,
+   "own_answered": 1
+  },
+  "Metro Shoes": {
+   "comments": 5079,
+   "buying": 619,
+   "waiting": 460,
+   "own_q": 7,
+   "own_answered": 0
+  },
+  "Starlet": {
+   "comments": 474,
+   "buying": 91,
+   "waiting": 77,
+   "own_q": 19,
+   "own_answered": 0
+  },
+  "Stylo": {
+   "comments": 27054,
+   "buying": 1218,
+   "waiting": 981,
+   "own_q": 58,
+   "own_answered": 0
+  },
+  "Unze London": {
+   "comments": 4906,
+   "buying": 414,
+   "waiting": 267,
+   "own_q": 1,
+   "own_answered": 0
+  },
+  "Walkeaze": {
+   "comments": 778,
+   "buying": 115,
+   "waiting": 87,
+   "own_q": 5,
+   "own_answered": 0
+  }
  }
 ]
